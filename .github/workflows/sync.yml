@@ -10,7 +10,7 @@ on:
 
   schedule:  
     # Every day at 22:00 AM UTC  
-    - cron: "00 22 * * *"  
+    # - cron: "00 22 * * *"  
   
 jobs:
   sync:
